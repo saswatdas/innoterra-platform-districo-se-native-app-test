@@ -1,0 +1,17 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 14 14"
+    id="vector">
+    <path
+        id="path"
+        d="M 0.25 7.019 L 13.75 7.019"
+        fill="#00000000"
+        stroke="#0DB14B"
+        stroke-width="1.5"/>
+    <path
+        id="path_1"
+        d="M 6.981 0.25 L 6.981 13.75"
+        fill="#00000000"
+        stroke="#0DB14B"
+        stroke-width="1.5"/>
+</svg>

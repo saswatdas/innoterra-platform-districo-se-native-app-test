@@ -1,0 +1,11 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 16 17"
+    id="vector">
+    <path
+        id="path"
+        d="M 11.625 1.793 L 15.207 5.375 L 6.082 14.5 L 2.5 14.5 L 2.5 10.918 L 11.625 1.793 Z M 3.5 11.332 L 3.5 13.5 L 5.668 13.5 L 13.793 5.375 L 11.625 3.207 L 3.5 11.332 Z"
+        fill="#0c2e40"
+        fill-opacity="0.92"
+        fill-rule="evenodd"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Leftmost Bar -->
+  <rect x="7" y="16" width="3.5" height="12" rx="0.5" fill="#073435"/>
+
+  <!-- Left Center (Highlighted) -->
+  <rect x="11.75" y="12" width="3.5" height="16" rx="0.5" fill="#0DB14B"/>
+
+  <!-- Right Center -->
+  <rect x="16.5" y="18" width="3.5" height="10" rx="0.5" fill="#073435"/>
+
+  <!-- Rightmost Bar -->
+  <rect x="21.25" y="20" width="3.5" height="8" rx="0.5" fill="#073435"/>
+</svg>
+
+
